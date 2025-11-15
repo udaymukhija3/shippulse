@@ -1,0 +1,75 @@
+syntax = "proto3";
+
+package shipment;
+
+option go_package = "github.com/shipment-tracker/service/pkg/proto;proto";
+
+import "google/protobuf/timestamp.proto";
+
+// ShipmentService handles courier shipment updates
+service ShipmentService {
+  rpc UpdateShipment(ShipmentUpdate) returns (UpdateResponse);
+  rpc BatchUpdateShipments(BatchShipmentUpdate) returns (UpdateResponse);
+  rpc GetShipmentStatus(ShipmentRequest) returns (ShipmentResponse);
+}
+
+message ShipmentUpdate {
+  string tracking_number = 1;
+  string courier_id = 2;
+  ShipmentStatus status = 3;
+  Location current_location = 4;
+  google.protobuf.Timestamp timestamp = 5;
+  string notes = 6;
+  double estimated_delivery_hours = 7;
+}
+
+message BatchShipmentUpdate {
+  repeated ShipmentUpdate updates = 1;
+}
+
+message ShipmentRequest {
+  string tracking_number = 1;
+}
+
+message ShipmentResponse {
+  Shipment shipment = 1;
+  bool success = 2;
+  string message = 3;
+}
+
+message UpdateResponse {
+  bool success = 1;
+  string message = 2;
+  int32 updated_count = 3;
+}
+
+message Shipment {
+  string id = 1;
+  string tracking_number = 2;
+  string courier_id = 3;
+  ShipmentStatus status = 4;
+  Location current_location = 5;
+  google.protobuf.Timestamp created_at = 6;
+  google.protobuf.Timestamp updated_at = 7;
+  string notes = 8;
+  double estimated_delivery_hours = 9;
+}
+
+message Location {
+  double latitude = 1;
+  double longitude = 2;
+  string address = 3;
+  string city = 4;
+  string country = 5;
+}
+
+enum ShipmentStatus {
+  UNKNOWN = 0;
+  PENDING = 1;
+  PICKED_UP = 2;
+  IN_TRANSIT = 3;
+  OUT_FOR_DELIVERY = 4;
+  DELIVERED = 5;
+  FAILED = 6;
+  RETURNED = 7;
+}
