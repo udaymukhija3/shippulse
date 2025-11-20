@@ -5,8 +5,8 @@ import (
 	"strconv"
 
 	"github.com/gin-gonic/gin"
-	"github.com/shipment-tracker/service/internal/models"
-	"github.com/shipment-tracker/service/internal/service"
+	"github.com/shippulse/service/internal/models"
+	"github.com/shippulse/service/internal/service"
 )
 
 // Handler holds all HTTP handlers

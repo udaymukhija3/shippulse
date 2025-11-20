@@ -4,8 +4,8 @@ import (
 	"testing"
 	"time"
 
-	"github.com/shipment-tracker/service/internal/auth"
-	"github.com/shipment-tracker/service/internal/models"
+	"github.com/shippulse/service/internal/auth"
+	"github.com/shippulse/service/internal/models"
 	"github.com/stretchr/testify/assert"
 )
 

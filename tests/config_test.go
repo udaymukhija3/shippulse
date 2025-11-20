@@ -5,7 +5,7 @@ import (
 	"testing"
 	"time"
 
-	"github.com/shipment-tracker/service/internal/config"
+	"github.com/shippulse/service/internal/config"
 	"github.com/stretchr/testify/assert"
 )
 

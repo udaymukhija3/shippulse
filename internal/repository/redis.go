@@ -7,7 +7,7 @@ import (
 	"time"
 
 	"github.com/redis/go-redis/v9"
-	"github.com/shipment-tracker/service/internal/models"
+	"github.com/shippulse/service/internal/models"
 )
 
 // RedisCache handles caching operations

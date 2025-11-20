@@ -8,7 +8,7 @@ import (
 	"testing"
 
 	"github.com/gin-gonic/gin"
-	"github.com/shipment-tracker/service/internal/models"
+	"github.com/shippulse/service/internal/models"
 	"github.com/stretchr/testify/assert"
 )
 

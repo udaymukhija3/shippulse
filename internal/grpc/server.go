@@ -4,9 +4,9 @@ import (
 	"context"
 	"fmt"
 
-	"github.com/shipment-tracker/service/internal/models"
-	"github.com/shipment-tracker/service/internal/service"
-	pb "github.com/shipment-tracker/service/pkg/proto"
+	"github.com/shippulse/service/internal/models"
+	"github.com/shippulse/service/internal/service"
+	pb "github.com/shippulse/service/pkg/proto"
 	"google.golang.org/protobuf/types/known/timestamppb"
 )
 

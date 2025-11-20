@@ -5,8 +5,8 @@ import (
 	"fmt"
 	"time"
 
-	"github.com/shipment-tracker/service/internal/models"
-	"github.com/shipment-tracker/service/internal/repository"
+	"github.com/shippulse/service/internal/models"
+	"github.com/shippulse/service/internal/repository"
 )
 
 // ShipmentService handles shipment business logic

@@ -6,8 +6,8 @@ import (
 	"fmt"
 	"sync"
 
-	"github.com/shipment-tracker/service/internal/models"
-	"github.com/shipment-tracker/service/internal/repository"
+	"github.com/shippulse/service/internal/models"
+	"github.com/shippulse/service/internal/repository"
 )
 
 // Hub maintains the set of active clients and broadcasts messages to them

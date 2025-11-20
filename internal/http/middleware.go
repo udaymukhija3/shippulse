@@ -6,8 +6,8 @@ import (
 	"strings"
 
 	"github.com/gin-gonic/gin"
-	"github.com/shipment-tracker/service/internal/auth"
-	"github.com/shipment-tracker/service/internal/models"
+	"github.com/shippulse/service/internal/auth"
+	"github.com/shippulse/service/internal/models"
 )
 
 type contextKey string

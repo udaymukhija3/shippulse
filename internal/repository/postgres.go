@@ -8,7 +8,7 @@ import (
 
 	"github.com/google/uuid"
 	_ "github.com/lib/pq"
-	"github.com/shipment-tracker/service/internal/models"
+	"github.com/shippulse/service/internal/models"
 )
 
 // PostgresRepository handles database operations

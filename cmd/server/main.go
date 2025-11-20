@@ -12,14 +12,14 @@ import (
 	"time"
 
 	"github.com/prometheus/client_golang/prometheus/promhttp"
-	"github.com/shipment-tracker/service/internal/auth"
-	"github.com/shipment-tracker/service/internal/config"
-	grpcHandler "github.com/shipment-tracker/service/internal/grpc"
-	httpHandler "github.com/shipment-tracker/service/internal/http"
-	"github.com/shipment-tracker/service/internal/repository"
-	"github.com/shipment-tracker/service/internal/service"
-	"github.com/shipment-tracker/service/internal/websocket"
-	pb "github.com/shipment-tracker/service/pkg/proto"
+	"github.com/shippulse/service/internal/auth"
+	"github.com/shippulse/service/internal/config"
+	grpcHandler "github.com/shippulse/service/internal/grpc"
+	httpHandler "github.com/shippulse/service/internal/http"
+	"github.com/shippulse/service/internal/repository"
+	"github.com/shippulse/service/internal/service"
+	"github.com/shippulse/service/internal/websocket"
+	pb "github.com/shippulse/service/pkg/proto"
 	"google.golang.org/grpc"
 )
 

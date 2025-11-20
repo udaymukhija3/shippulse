@@ -3,7 +3,7 @@ package tests
 import (
 	"testing"
 
-	"github.com/shipment-tracker/service/internal/models"
+	"github.com/shippulse/service/internal/models"
 	"github.com/stretchr/testify/assert"
 )
 

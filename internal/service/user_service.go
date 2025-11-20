@@ -5,9 +5,9 @@ import (
 	"errors"
 	"fmt"
 
-	"github.com/shipment-tracker/service/internal/auth"
-	"github.com/shipment-tracker/service/internal/models"
-	"github.com/shipment-tracker/service/internal/repository"
+	"github.com/shippulse/service/internal/auth"
+	"github.com/shippulse/service/internal/models"
+	"github.com/shippulse/service/internal/repository"
 )
 
 var (

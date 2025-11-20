@@ -6,8 +6,8 @@ import (
 	"log"
 	"time"
 
-	"github.com/shipment-tracker/service/internal/metrics"
-	"github.com/shipment-tracker/service/internal/repository"
+	"github.com/shippulse/service/internal/metrics"
+	"github.com/shippulse/service/internal/repository"
 )
 
 // AnomalyDetectionService handles anomaly detection for shipments
